@@ -1,0 +1,6 @@
+- [Home](home.md)
+- [Getting Started](getting-started.md)
+- [Usage](usage.md)
+- [Configuration](configuration.md)
+- [Contributing](CONTRIBUTING.md)
+- [License](LICENSE)
